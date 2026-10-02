@@ -1,11 +1,12 @@
 ## Hi, I'm Everett 👋
 
-- 🏫 Junior at NC State University in the Accelerated Bachelor's/Master's program studying Computer Science with an AI Concentration
+- 🏫 Senior at NC State University in the Accelerated Bachelor's/Master's program studying Computer Science with an AI Concentration (B.S. '27, M.S. '28)
+- 🔭 Looking for a summer 2027 AI or ML research internship or REU 
 - 💻 Interning at the NC State Center for Geospatial Analytics working on a new C++ depth camera driver for Tangible Landscape, an accessible geospatial modeling tool, see [tangible-landscape](https://github.com/tangible-landscape) and [r.in.kinect](https://github.com/EverettTucker471/r.in.kinect/tree/femto-bolt)
-- 🌱 Researching UAV Networking with a custom digital twin, which we are currently using to train a GNN-Communication MARL Model, see [RL-AERPAW-DT](https://github.com/EverettTucker471/RL-AERPAW-DT)
-- 🔭 Will be joining Expedia this summer in Seattle as a Data Engineering Intern!
+- 🌱 Leading a project researching multi-agent UAV skill discovery reinforcement learning with a focus on disaster relief scenarios - see [UAV Skill-Based Transfer Learning](https://github.com/EverettTucker471/uav-skill-based-transfer-learning)
+- ✈️ Worked at Expedia in Seattle this past summer as a Data Engineering Intern testing an LLM harness for customer service analytics!
 - 🥇 Member of the NC State Competitive Programming Club competing in the International Collegiate Programming Contest
-- 🤝 Interested in collaborating on projects within data modeling, analysis, or machine learning, especially within physical systems
+- 🤝 Interested in collaborating on projects within artificial intelligence, machine learning, or algorithm development, especially applied to physical systems
 - ⚡ Fun fact: I used to race sailboats in Lake Michigan 🌊⛵!
 
 🔍 If you want to collaborate or chat, please reach out at eftucker@ncsu.edu
