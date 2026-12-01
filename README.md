@@ -7,7 +7,7 @@
 - ✈️ Worked at Expedia in Seattle this past summer as a Data Engineering Intern testing an LLM harness for customer service analytics!
 - 🥇 Member of the NC State Competitive Programming Club competing in the International Collegiate Programming Contest
 - 🤝 Interested in collaborating on projects within artificial intelligence, machine learning, or algorithm development, especially applied to physical systems
-- ⚡ Fun fact: I used to race sailboats in Lake Michigan 🌊⛵!
+- ⚡ Fun fact: I used to race sailboats on Lake Michigan 🌊⛵!
 
 🔍 If you want to collaborate or chat, please reach out at eftucker@ncsu.edu
 
