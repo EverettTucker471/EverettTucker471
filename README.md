@@ -1,7 +1,8 @@
 ## Hi, I'm Everett 👋
 
 - 🏫 Senior at NC State University in the Accelerated Bachelor's/Master's program studying Computer Science with an AI Concentration (B.S. '27, M.S. '28)
-- 🔭 Looking for a summer 2027 AI or ML research internship or REU 
+- 🔭 Looking for a summer 2027 AI or ML research internship or REU
+- 🌍 Co-Founder of Exploratory Technologies at NC State, a student organization dedicated to connecting engineering students with natural science research projects.
 - 💻 Interning at the NC State Center for Geospatial Analytics working on a new C++ depth camera driver for Tangible Landscape, an accessible geospatial modeling tool, see [tangible-landscape](https://github.com/tangible-landscape) and [r.in.kinect](https://github.com/EverettTucker471/r.in.kinect/tree/femto-bolt)
 - 🌱 Leading a project researching multi-agent UAV skill discovery reinforcement learning with a focus on disaster relief scenarios - see [UAV Skill-Based Transfer Learning](https://github.com/EverettTucker471/uav-skill-based-transfer-learning)
 - ✈️ Worked at Expedia in Seattle this past summer as a Data Engineering Intern testing an LLM harness for customer service analytics!
